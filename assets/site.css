@@ -61,3 +61,5 @@ img{max-width:100%}
 .svc-text strong{font-size:17px !important}
 .svc-arrow{display:block;flex:none}
 }
+.eyebrow::before{content:"";display:inline-block;width:22px;height:15px;margin-right:10px;vertical-align:-2px;background:url(deco-dots.svg) no-repeat center/contain}
+@media (max-width:760px){.deco-sm-hide{display:none}}
