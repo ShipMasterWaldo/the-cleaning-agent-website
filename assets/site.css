@@ -1,0 +1,33 @@
+body{margin:0;font-family:Montserrat,sans-serif;color:#222222;background:#ffffff}
+a{color:#1E3A6D}a:hover{color:#2F8FCC}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:#1E3A6D;color:#ffffff;font-weight:600;font-size:15px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
+.btn:hover{background:#2F8FCC;color:#ffffff}
+.btn-ghost{background:transparent;color:#1E3A6D;box-shadow:inset 0 0 0 2px #1E3A6D}
+.btn-ghost:hover{background:#1E3A6D;color:#ffffff}
+.btn-light{background:#ffffff;color:#1E3A6D}
+.btn-light:hover{background:#6EC1E4;color:#1E3A6D}
+.navlink{text-decoration:none;font-weight:500;font-size:15px;color:#1E3A6D;padding:10px 2px;border-bottom:2px solid transparent}
+.navlink:hover{color:#2F8FCC}
+.navlink.on{font-weight:700;border-bottom-color:#2F8FCC}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:0.14em;color:#2A6FA0}
+.h1{margin:0;font-size:clamp(38px,5vw,62px);line-height:1.05;font-weight:800;color:#1E3A6D;letter-spacing:-0.02em}
+.h2{margin:0;font-size:clamp(30px,3.4vw,44px);line-height:1.1;font-weight:700;color:#1E3A6D}
+.lead{margin:0;font-size:18px;line-height:1.6}
+.card{background:#F2F4F7;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-size:18px;font-weight:600;color:#1E3A6D}
+.card p{margin:0;font-size:14px;line-height:1.6}
+.chip{font-size:13px;font-weight:600;color:#1E3A6D;background:#ffffff;border-radius:999px;padding:8px 14px}
+.li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5}
+.li svg{flex:none;margin-top:2px}
+.ph{width:100%;object-fit:cover;display:block;border-radius:22px}
+.crumbs{display:flex;gap:8px;font-size:13px;font-weight:500}
+.crumbs a{text-decoration:none}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#1E3A6D}
+.field input,.field select,.field textarea{font:inherit;font-weight:400;font-size:15px;color:#222222;padding:12px 14px;border:1px solid #C9D2DE;border-radius:10px;background:#ffffff;min-height:48px;box-sizing:border-box}
+@media (max-width:760px){.wrap{padding:0 20px}.navrow{gap:16px !important}}
+.filter{min-height:44px;padding:0 20px;border-radius:999px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;border:2px solid #1E3A6D;background:#ffffff;color:#1E3A6D}
+.filter[aria-pressed="true"]{background:#1E3A6D;color:#ffffff}
+.thanks{display:flex;flex-direction:column;gap:16px;align-items:flex-start;padding:24px 0}
+[hidden]{display:none !important}
+img{max-width:100%}
