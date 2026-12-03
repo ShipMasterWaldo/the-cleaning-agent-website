@@ -35,5 +35,5 @@ Any static host works. For **GitHub Pages**: go to Settings → Pages, choose *D
 ## To do before going live
 
 - **Quote form:** it currently opens the visitor's email app with the request pre-filled to `tcapng@gmail.com`. To receive submissions directly, point the form at a service such as Formspree or Netlify Forms.
-- **Social links:** the Facebook and LinkedIn buttons link to the sites' home pages. Replace them with the business's own page URLs (search for `facebook.com` and `linkedin.com`).
+- **Social links:** Facebook, Instagram and LinkedIn are linked in the footer and on the Contact page.
 - **Contact details:** confirm the phone, email and address. The brand guidelines list `info@thecleaningagent.com.pg` and the domain `thecleaningagent.com.pg`.
