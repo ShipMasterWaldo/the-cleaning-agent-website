@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <div style="width:100%;background:#ffffff;font-family:Montserrat,sans-serif;color:#222222">
@@ -62,7 +62,7 @@
       <span class="eyebrow" style="color:#4A7F00">WHAT’S INCLUDED</span>
       <h2 class="h2">Waste services we offer</h2>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px">
+    <div id="svc-grid" class="svc-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px">
       <div class="card"><h3>General waste collection</h3><p>Regular collection and safe disposal of non-hazardous waste from residential, commercial and industrial properties.</p></div>
       <div class="card"><h3>Recycling services</h3><p>Separation and collection of paper, plastic, metal and glass.</p></div>
       <div class="card"><h3>Hazardous waste</h3><p>Safe handling, transport and disposal under strict environmental and safety rules.</p></div>
@@ -72,6 +72,7 @@
       <div class="card"><h3>Waste audits &amp; consulting</h3><p>Assessing what you produce and designing practical ways to reduce it.</p></div>
       <div class="card"><h3>Equipment &amp; supplies</h3><p>Bins, compactors, recycling containers and PPE for safe, efficient handling.</p></div>
     </div>
+    <button type="button" id="show-all" class="btn btn-ghost show-all" aria-expanded="false" aria-controls="svc-grid"><span>Show all services</span></button>
   </div>
 </section>
 
@@ -155,6 +156,20 @@
   nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){set(false);btn.focus();}});
   window.matchMedia('(min-width:941px)').addEventListener('change',function(m){if(m.matches)set(false)});
+})();
+</script>
+<script>
+(function(){
+  var grid=document.getElementById('svc-grid'),btn=document.getElementById('show-all');
+  if(!grid||!btn)return;
+  var total=grid.querySelectorAll('.card').length,label=btn.querySelector('span');
+  label.textContent='Show all '+total+' services';
+  btn.addEventListener('click',function(){
+    var open=grid.classList.toggle('expanded');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    label.textContent=open?'Show fewer':'Show all '+total+' services';
+    if(!open)grid.scrollIntoView({block:'start'});
+  });
 })();
 </script>
 </body>

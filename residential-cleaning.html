@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <div style="width:100%;background:#ffffff;font-family:Montserrat,sans-serif;color:#222222">
@@ -62,7 +62,7 @@
       <span class="eyebrow" style="color:#2A6FA0">WHAT’S INCLUDED</span>
       <h2 class="h2">Residential services we offer</h2>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px">
+    <div id="svc-grid" class="svc-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px">
       <div class="card"><h3>Corporate apartment contracts</h3><p>Regular, thorough cleaning that keeps corporate apartments welcoming for tenants and visitors.</p></div>
       <div class="card"><h3>Regular house cleaning</h3><p>Dusting, vacuuming, mopping and general tidying for an inviting home.</p></div>
       <div class="card"><h3>Deep cleaning</h3><p>Extra attention for kitchens, bathrooms and hidden spaces.</p></div>
@@ -77,6 +77,7 @@
       <div class="card"><h3>Specialised cleaning</h3><p>Care for allergy sufferers, pet owners and specific requests.</p></div>
       <div class="card"><h3>Personalised cleaning plans</h3><p>A schedule built around your household’s needs and preferences.</p></div>
     </div>
+    <button type="button" id="show-all" class="btn btn-ghost show-all" aria-expanded="false" aria-controls="svc-grid"><span>Show all services</span></button>
   </div>
 </section>
 
@@ -160,6 +161,20 @@
   nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){set(false);btn.focus();}});
   window.matchMedia('(min-width:941px)').addEventListener('change',function(m){if(m.matches)set(false)});
+})();
+</script>
+<script>
+(function(){
+  var grid=document.getElementById('svc-grid'),btn=document.getElementById('show-all');
+  if(!grid||!btn)return;
+  var total=grid.querySelectorAll('.card').length,label=btn.querySelector('span');
+  label.textContent='Show all '+total+' services';
+  btn.addEventListener('click',function(){
+    var open=grid.classList.toggle('expanded');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    label.textContent=open?'Show fewer':'Show all '+total+' services';
+    if(!open)grid.scrollIntoView({block:'start'});
+  });
 })();
 </script>
 </body>

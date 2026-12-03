@@ -45,3 +45,9 @@ img{max-width:100%}
 .mainnav .navlink.on{color:#2F8FCC;border-bottom-color:#E6EAF0}
 .mainnav .btn{margin-top:20px;min-height:52px;font-size:16px}
 }
+.show-all{display:none;align-self:flex-start}
+@media (max-width:760px){
+.svc-grid:not(.expanded) .card:nth-child(n+5){display:none}
+.show-all{display:inline-flex}
+.svc-list{display:none}
+}
