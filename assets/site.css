@@ -51,3 +51,13 @@ img{max-width:100%}
 .show-all{display:inline-flex}
 .svc-list{display:none}
 }
+.svc-arrow{display:none}
+@media (max-width:760px){
+.svc-cards{gap:12px !important}
+.svc-card{flex-direction:row !important;align-items:center;gap:16px !important;background:#F2F4F7;border-radius:16px;padding:18px 18px 18px 20px}
+.svc-img{display:none}
+.svc-num{flex:none;width:40px;height:40px;border-radius:50%;background:#ffffff;display:flex;align-items:center;justify-content:center}
+.svc-text{flex:1;gap:4px !important}
+.svc-text strong{font-size:17px !important}
+.svc-arrow{display:block;flex:none}
+}
